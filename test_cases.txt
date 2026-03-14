@@ -1,0 +1,58 @@
+Test 1 - Grade A.
+
+  Student Grade Calculator. 
+  Enter Student Name: Leo Master 
+  Enter student marks (0-100)98
+  📊 RESULT OF Leo Master: 
+  MArks: 98/100
+  Grade: A
+  THE BEST!!. Keep it up!!
+
+Test 2 - Grade B
+
+  Enter Student Name: Manikanta 
+  Enter student marks (0-100)88
+  📊 RESULT OF Manikanta: 
+  MArks: 88/100
+  Grade: B
+  Very Good!!. Keep it up!!
+
+Test 3 - Grade C
+
+  Enter Student Name: Ajith    
+  Enter student marks (0-100): 71
+  📊 RESULT OF Ajith: 
+  MArks: 71/100
+  Grade: C
+  Nice!!. Keep it up!!
+
+Test 4 - Grade D
+
+  Enter Student Name: Tejas
+  Enter student marks (0-100): 65
+  📊 RESULT OF Tejas: 
+  MArks: 65/100
+  Grade: D
+  Good. Keep it up!!
+
+Test 5 - Grade F
+
+  Enter Student Name: Mahesh
+  Enter student marks (0-100): 57
+  📊 RESULT OF Mahesh:
+  MArks: 57/100
+  Grade: F
+  OHOH.. FAILED.. Better Luck Nxt Time
+
+Test 6 - Out of range(0-100)
+
+  Enter Student Name: Raju
+  Enter student marks (0-100): 101
+  ALERT!!..
+  please enter marks Only between 0 - 100
+
+Test 7 - Non Numeric value entered in marks.
+
+  Enter Student Name: Amulya
+  Enter student marks (0-100): Hello hii
+  Invalid marks. please Entry only Numerial value only.!!
